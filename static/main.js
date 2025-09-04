@@ -24,3 +24,4 @@ function checkHealth() {
       document.getElementById('response').className = 'response error'
     })
 }
+
